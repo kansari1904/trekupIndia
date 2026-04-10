@@ -7,7 +7,7 @@ const SectionHeader = () => {
       </h2>
 
       {/* Responsive underline */}
-      <div className="mx-auto w-100 sm:w-100 lg:w-190 h-1 bg-orange-500 rounded-full mb-5" />
+      <div className="mx-auto w-24 sm:w-32 lg:w-40 h-1 bg-orange-500 rounded-full mb-5"/>
 
       <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto px-2">
         Discover the most exciting ongoing and upcoming treks for 2026,

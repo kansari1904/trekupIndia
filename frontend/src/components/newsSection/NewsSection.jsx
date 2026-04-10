@@ -14,7 +14,7 @@ const NewsSection = () => {
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold md:text-3xl  text-center text-[#1a1f5e]">
                     Latest Trekking News & Updates
                 </h2>
-                <div className="mx-auto w-100 sm:w-100 lg:w-150 h-1 bg-orange-500 rounded-full mt-3 mb-8"></div>
+                <div className="mx-auto w-24 sm:w-32 lg:w-40 h-1 bg-orange-500 rounded-full mt-3 mb-8"></div>
 
                 {/* Content */}
                 <div className="grid md:grid-cols-2 gap-6">
